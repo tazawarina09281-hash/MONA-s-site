@@ -1,0 +1,266 @@
+*{
+padding: 0;
+margin: 0;box-sizing: border-box;
+}
+ul{
+list-style: none;
+}
+a{
+color: inherit;
+text-decoration: none;
+}
+body{
+font-family: sans-serif;
+font-size: 16px;
+color: #000;
+line-height: 1;
+background-color: #fff;
+}
+img{
+max-width: 100%;
+}
+.header{
+background-color: #000;
+color: #fff;
+}
+.toggle-menu-button img{
+filter: brightness(0) invert(1);
+}
+.header-inner{
+min-width: 1200px;
+height: 110px;
+margin-left: auto;
+margin-right: auto;
+padding-left: 40px;
+padding-right: 40px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.toggle-menu-button{
+display: none;
+}
+.header-logo{
+display: block;
+width: 170px;
+}
+.site-menu ul{
+display: flex;
+}
+.site-menu ul li{
+margin-left: 20px;
+margin-right: 20px;
+}
+.site-menu ul li a {
+font-family: "Cormorant Garamond", serif;
+font-optical-sizing: auto;
+font-weight: 700;
+font-style: normal;
+}
+footer{
+color: #fff;
+background-color: #000;
+padding-top: 60px;
+padding-bottom: 15px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.footer-logo{
+display: block;
+width: 235px;
+margin-top: 90px;
+}
+.font-tel{
+font-style: 13px;
+margin-top: 16px;
+}
+.copyright{
+font-size: 14px;
+font-weight: bold;
+margin-top: 90px;
+}
+
+@media (max-width: 1000px){
+    .site-menu ul {
+    display: block;
+    text-align: center;
+    }
+    .site-menu li{
+    margin-top: 20px;
+    }
+    .header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #000;
+    height: 64px;
+    z-index: 10;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .header-inner{
+    padding-left: 10px;
+    padding-right: 20px;
+    height: 100%;
+    position: relative;
+    min-width: 0;
+    }
+    .header-logo{
+    width: 200px;
+    transform: translate(-20px, 10px);
+    }
+    .header-site-menu{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    color: #fff;
+    background-color: skyblue;
+    padding-top: 30px;
+    padding-bottom: 50px;
+    padding: none;
+    display: none;
+    }
+    .header-site-menu.header-site-menu.is-show{
+        display: block;
+    }
+    .toggle-menu-button{
+    display: block;
+    width: 52px;
+    height: 40px;
+    z-index: 11;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    outline: none;
+    position: absolute;
+    right: 20px;
+    top: 13px;
+    }
+    .toggle-menu-button img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    }
+    .header-site-menu.is-show{
+    display: block;
+    }
+    .main{
+    padding-top: 50px;
+    }
+    .footer-logo{
+    margin-top: 60px;
+    }
+    .footer-tel{
+    font-size: 20px;
+    }
+    .copyright{
+    margin-top: 50px;
+    }
+}
+
+.footer-mail {
+    margin-bottom: 20px;
+}
+
+.footer-mail + a {
+    margin-bottom: 12px;
+}
+
+.gallery-main {
+    padding: 70px 40px 100px;
+}
+.gallery-intro {
+    margin: 0 auto 68px;
+    max-width: 1200px;
+    text-align: center;
+}
+.gallery-intro p {
+    color: #777;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+    letter-spacing: .16em;
+}
+.gallery-intro h1 {
+    font-family: "Cormorant Garamond", serif;
+}
+.gallery-intro h1 {
+    margin-top: 10px;
+    font-size: 42px;
+}
+.gallery-intro h1::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 1px;
+    margin: 16px auto 0;
+    background-color: #111;
+}
+.gallery-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+}
+.photo-card {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    min-width: 0;
+    border: 2px solid #777;
+    padding: 10px;
+    background: #fff;
+}
+.photo-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.photo-card a {
+    margin-top: 40px;
+    min-height: 30px;
+    padding: 0;
+    line-height: 1.5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.photo-card a {
+    color: #222;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.photo-card a:hover {
+    color: #777;
+}
+
+@media (max-width: 1000px) {
+    .gallery-main {
+        padding: 92px 20px 70px;
+    }
+    .gallery-intro {
+        margin-bottom: 50px;
+    }
+    .gallery-section {
+        margin-bottom: 52px;
+    }
+    .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+}

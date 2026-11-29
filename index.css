@@ -1,0 +1,277 @@
+@charset "UTF-8";
+
+.first-view{
+    height: 100vh;
+    background-image: url("./サイト資料/バラ/IMG_7370.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.first-view-text{
+    width: 100%;
+    padding-left: 40px;
+    text-align: left;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 1px 1px 10px #000;
+}
+.first-view-text h1{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 56px;
+    line-height: 72px;
+}
+.first-view-text p {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.link-button-area{
+    text-align: center;
+    /* margin-top: 20px;
+    transform: translateY(-30px); */
+    margin: 40px 0;
+}
+
+.link-button {
+    background-color: rgb(252, 108, 108);
+    display: inline-block;
+    min-width: 180px;
+    line-height: 48px;
+    border-radius: 24px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+}
+
+.link-button:hover{
+    background-color: skyblue;
+}
+
+.profile-link-button {
+    background-color: #8C829F;
+    border-radius: 0;
+}
+
+.profile-link-button:hover {
+    background-color: #51465F;
+}
+
+.gallery{
+    background-color: #f8f8f8;
+    padding-top: 45px;
+    padding-bottom: 55px;
+}
+.gallery h2{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+.item-list{
+    display: flex;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    padding-left: 60px;
+    padding-right: 60px;
+    overflow: scroll;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.item-list::-webkit-scrollbar{
+    display: none;
+}
+.item-list li{
+    flex-shrink: 0;
+    width: 260px;
+    margin-left: 75px;
+}
+.item-list li:first-child{
+    margin-left: 0;
+}
+
+
+
+
+/* 写真の上にヘッダーを重ねる */
+.home .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 10;
+    color: #fff;
+}
+
+.home .header-inner {
+    height: 64px;
+    padding-left: 0;
+}
+
+.home .site-menu ul li a {
+    color: #fff;
+    letter-spacing: 0.08em;
+}
+
+.home .first-view {
+    height: auto;
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+}
+
+.home .first-view-text {
+    transform: translateY(0);
+}
+
+.top-photo {
+    position: relative;
+    height: 66.666vh;
+    overflow: hidden;
+}
+
+.top-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0) 50%,
+        rgba(255, 255, 255, 0.15) 60%,
+        rgba(255, 255, 255, 0.5) 70%,
+        rgba(255, 255, 255, 0.82) 80%,
+        rgba(255, 255, 255, 0.98) 92%,
+        #fff 100%
+    );
+    pointer-events: none;
+}
+
+.top-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.top-photo .link-button-area {
+    position: absolute;
+    bottom: 40px;
+    right: calc(9% - 20px);
+    z-index: 1;
+    margin: 0;
+}
+
+.top-photo-content {
+    position: absolute;
+    top: 50%;
+    right: 9%;
+    z-index: 1;
+    width: min(34%, 420px);
+    transform: translateY(-50%);
+    line-height: 1.9;
+    text-align: right;
+    text-shadow: 3px 3px 6px #fff;
+}
+
+.top-photo-content::before {
+    content: "";
+    position: absolute;
+    top: calc(35px + 1em);
+    bottom: 0;
+    right: -20px;
+    width: 1px;
+    background-color: #000;
+}
+
+.top-photo-content h2 {
+    margin: 8px 0 18px;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.section-label {
+    color: #425276;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+}
+
+.home .header {
+    top: 1em;
+}
+
+.home .header-inner {
+    padding-left: 1em;
+}
+
+.home .header-logo {
+    width: 300px;
+    transform: translateX(-23%);
+}
+
+.home .header-site-menu {
+    transform: translateY(-8px);
+}
+
+@media (max-width: 1000px) {
+    .home .first-view-text h1 {
+        font-size: 35px;
+        line-height: 56px;
+    }
+
+    .top-photo-content {
+        top: auto;
+        right: 8%;
+        bottom: 18%;
+        width: 84%;
+        transform: none;
+        text-shadow:
+            0 0 12px #fff,
+            0 0 24px #fff;
+    }
+
+    .top-photo .link-button-area {
+    bottom: 30px;
+}
+
+    .home .header {
+        position: absolute;
+        top: 0.5em;
+        height: 64px;
+        background: transparent;
+        box-shadow: none;
+    }
+    .home .main {
+        padding-top: 0;
+    }
+    .home .header-inner {
+        height: 64px;
+        padding-left: 1em;
+    }
+    .home .header-logo {
+        width: 300px;
+        transform: translateX(-23%);
+    }
+    .home .toggle-menu-button {
+        width: 70px;
+        height: 70px;
+        top: 50%;
+        right: 1em;
+        transform: translateY(calc(-50% - 7px));
+        z-index: 20;
+    }
+    .home .header-site-menu {
+        background: rgba(0, 0, 0, 0.72);
+        transform: none;
+    }
+    .item-list{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .item-list li{
+        width: 220px;
+        margin-left: 30px;
+    }
+}

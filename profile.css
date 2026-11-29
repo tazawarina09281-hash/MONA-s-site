@@ -1,0 +1,160 @@
+@charset "UTF-8";
+
+.profile-page {
+    background: #f8f8f8;
+}
+
+/* index と同じく、ヘッダーを上に重ねる */
+.profile-page .header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 10;
+    color: #fff;
+    background: #000;
+}
+
+.profile-page .header-inner {
+    height: 64px;
+    padding-left: 1em;
+}
+
+.profile-page .header-logo {
+    width: 300px;
+    transform: translateX(-23%);
+}
+
+.profile-page .header-site-menu {
+    transform: translateY(-8px);
+}
+
+.profile-page .site-menu ul li a {
+    color: #fff;
+}
+
+.profile-page .main {
+    padding: 0;
+    font-family: "Cormorant Garamond", serif;
+}
+
+/* 左：プロフィール文、右：イラスト */
+.profile-page .ferture-text {
+    display: flex;
+    align-items: center;
+    gap: clamp(48px, 8vw, 140px);
+    min-height: min(760px, 100vh);
+    padding: 150px 9% 80px;
+}
+
+.profile-page .profile-copy {
+    flex: 1 1 46%;
+    min-width: 0;
+}
+
+.profile-page .title {
+    margin-bottom: clamp(48px, 8vh, 90px);
+    color: #425276;
+}
+
+.profile-page .title h1 {
+    font-size: clamp(38px, 4.4vw, 64px);
+    letter-spacing: .08em;
+}
+
+/* PROFILE と同じ左端に揃え、MONAから説明文まで縦線を通す */
+.profile-page .feature-text {
+    width: min(100%, 470px);
+    padding-left: 24px;
+    border-left: 1px solid #425276;
+    text-align: left;
+}
+
+.profile-page .feature-text h1 {
+    font-size: clamp(36px, 4vw, 52px);
+    letter-spacing: .1em;
+}
+
+.profile-page .feature-text h2 {
+    margin-top: 8px;
+    font-size: clamp(18px, 1.8vw, 24px);
+    letter-spacing: .08em;
+}
+
+.profile-page .feature-text p {
+    margin-top: 32px;
+    font-size: clamp(15px, 1.45vw, 18px);
+    line-height: 2;
+}
+
+.profile-page .ferture-text > img {
+    flex: 0 1 440px;
+    width: min(38vw, 440px);
+    max-height: calc(100vh - 180px);
+    object-fit: contain;
+    object-position: right center;
+}
+
+@media (max-width: 1000px) {
+    .profile-page .header {
+        top: 0;
+        height: 64px;
+        background: #000;
+        box-shadow: none;
+    }
+
+    .profile-page .header-inner {
+        height: 64px;
+    }
+
+    .profile-page .header-logo {
+        transform: translate(-23%, 10px);
+    }
+
+    .profile-page .toggle-menu-button {
+        width: 70px;
+        height: 70px;
+        top: 50%;
+        right: 1em;
+        transform: translateY(calc(-50% + 3px));
+        z-index: 20;
+    }
+
+    .profile-page .header-site-menu {
+        background: rgba(0, 0, 0, .72);
+        transform: none;
+    }
+
+    .profile-page .ferture-text {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 48px;
+        min-height: 0;
+        padding: 120px 8% 60px;
+    }
+
+    .profile-page .profile-copy,
+    .profile-page .feature-text {
+        width: 100%;
+    }
+
+    /* スマホでは PROFILE → イラスト → 紹介文 の順に並べる */
+    .profile-page .profile-copy {
+        display: contents;
+    }
+
+    .profile-page .title {
+        order: 1;
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .profile-page .ferture-text > img {
+        order: 2;
+        align-self: center;
+        width: min(82vw, 440px);
+        max-height: none;
+    }
+
+    .profile-page .feature-text {
+        order: 3;
+    }
+}

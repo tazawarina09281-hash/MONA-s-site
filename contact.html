@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MONA | Contact</title>
+<link rel="stylesheet" href="./common.css">
+<link rel="stylesheet" href="./contact.css">
+<script src="./common.js" defer></script>
+</head>
+<body>
+<header class="header">
+    <div class="header-inner">
+        <a class="header-logo" href="./index.html"><img src="./ロゴ/ヘッダーロゴ.png" alt="MONA"></a>
+        <button class="toggle-menu-button" type="button" aria-label="メニューを開く"><img src="./ロゴ/メニューマーク.png" alt=""></button>
+        <div class="header-site-menu">
+            <nav class="site-menu" aria-label="メインメニュー">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./profile.html">Profile</a></li>
+                    <li><a href="./gallery.html">Gallery</a></li>
+                    <li><a href="./contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="contact-main">
+    <h1>CONTACT</h1>
+    <form class="contact-form" action="#" method="post">
+        <div class="form-field">
+            <label for="name">お名前</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+            <label for="email">メールアドレス</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+            <label for="tel">お電話番号</label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel">
+        </div>
+        <div class="form-field">
+            <label for="category">お問い合わせ種別</label>
+            <select id="category" name="category" required>
+                <option value="" selected disabled>選択してください</option>
+                <option value="photo">写真について</option>
+                <option value="request">ご依頼について</option>
+                <option value="other">その他</option>
+            </select>
+        </div>
+        <div class="form-field">
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="message" rows="7" required></textarea>
+        </div>
+        <button class="submit-button" type="submit">送信する</button>
+    </form>
+</main>
+
+<footer class="footer">
+    <nav class="site-menu" aria-label="フッターメニュー">
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./profile.html">Profile</a></li>
+            <li><a href="./gallery.html">Gallery</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <a class="footer-logo" href="./index.html"><img src="./ロゴ/透過ロゴ.png" alt="MONA"></a>
+    <p class="footer-mail">mail hogehoge@gmail.com</p>
+    <p class="copyright"><small>&copy; MONA</small></p>
+</footer>
+</body>
+</html>
